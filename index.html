@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Exam - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Online Examination System</h2>
+<script>
+function login() {
+  let username = document.getElementById("loginUser").value;
+  let password = document.getElementById("loginPass").value;
+
+  let storedUser = JSON.parse(localStorage.getItem("registeredUser"));
+
+  if (!storedUser) {
+    alert("No user registered!");
+    return;
+  }
+
+  if (username === storedUser.username && password === storedUser.password) {
+   
+    window.location.href = "main.html"; // go to exam page
+  } else {
+    alert("Invalid username or password!");
+  }
+}
+</script>
+
+<input type="text" id="loginUser" placeholder="Username">
+<input type="password" id="loginPass" placeholder="Password">
+<button onclick="login()">Login</button>
+<p>
+  Don't have an account?
+  <a href="register.html">Register here</a>
+</p>

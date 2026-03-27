@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<script>
+let user = JSON.parse(localStorage.getItem("registeredUser"));
+
+if (!user) {
+  alert("Please login first!");
+  window.location.href = "index.html";
+}
+</script>
+<body>
+
+<div class="dashboard">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>LEARNING COURSES</h2>
+
+    <a href="#">Dashboard</a>
+    <a href="software.html">Software Development</a>
+    <a href="net.html">Networking</a>
+    <a href="cyber.html">Cyber Security</a>
+    <a href="db.html">Database Systems</a>
+    <a href="machine.html">AI & Machine Learning</a>
+    <a href="index.html"><b>Logout</b></a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main">
+
+    <h1><h2>WELCOME TO ONLINE EXAMINATION SYSTEM<span id="loginUser"></span></h2>👨‍🎓</h1>
+    <p>Select a course to start your exam .</p>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Software Development</h3>
+        <p>Learn HTML, CSS, JavaScript, React</p>
+        <button>Start Exam</button>
+      </div>
+
+      <div class="card">
+        <h3>Networking</h3>
+        <p>Learn TCP/IP, Routing, Switching</p>
+        <button>Start Exam</button>
+      </div>
+
+      <div class="card">
+        <h3>Cyber Security</h3>
+        <p>Learn Ethical Hacking & Security</p>
+        <button>Start Exam</button>
+      </div>
+
+      <div class="card">
+        <h3>Database Systems</h3>
+        <p>Learn MySQL, SQL Queries</p>
+        <button>Start Exam</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>

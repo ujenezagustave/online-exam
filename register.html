@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="reg.css">
+</head>
+<body>
+
+<div class="register-container">
+
+  <h2>Register</h2>
+
+  <script>
+function register() {
+  let username = document.getElementById("regUser").value;
+  let password = document.getElementById("regPass").value;
+
+  if (username === "" || password === "") {
+    alert("Please fill all fields!");
+    return;
+  }
+
+  // Save user
+  let user = {
+    username: username,
+    password: password
+  };
+
+  localStorage.setItem("registeredUser", JSON.stringify(user));
+
+  // 🚀 DIRECT GO TO LOGIN PAGE
+  window.location.href = "index.html";
+}
+</script>
+
+  <input type="text" id="regUser" placeholder="Username">
+
+  <input type="password" id="regPass" placeholder="Password">
+
+  <button onclick="register()">Register</button>
+
+  <p>
+    Already have an account?
+    <a href="index.html">Login here</a>
+  </p>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+/**<div class="card">
+  <h3>Software Development</h3>
+  <p>Learn HTML, CSS, JavaScript, React</p>
+  <button onclick="startExam('software-exam.html')">Start Exam</button>
+</div>
+
+<div class="card">
+  <h3>Networking</h3>
+  <p>Learn TCP/IP, Routing, Switching</p>
+  <button onclick="startExam('network-exam.html')">Start Exam</button>
+</div>
+
+<div class="card">
+  <h3>Cyber Security</h3>
+  <p>Learn Ethical Hacking & Security</p>
+  <button onclick="startExam('cyber-exam.html')">Start Exam</button>
+</div>
+
+<div class="card">
+  <h3>Database Systems</h3>
+  <p>Learn MySQL, SQL Queries</p>
+  <button onclick="startExam('db-exam.html')">Start Exam</button>
+</div>
+
+<div class="card">
+  <h3>AI & Machine Learning</h3>
+  <p>Learn AI & ML Concepts</p>
+  <button onclick="startExam('ai-exam.html')">Start Exam</button>
+</div> **/
